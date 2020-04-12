@@ -1,0 +1,1 @@
+<h2>Arquitectura de la aplicación</h2>
