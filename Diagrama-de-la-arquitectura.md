@@ -14,4 +14,5 @@
 
 ## Diagrama de la arquitectura (Crear cursos, registrar asistencias)
 
+
 ![](https://github.com/jeremiastome/gestoraula-doc/blob/master/Diagrama%20de%20arquitectura.jpg)
