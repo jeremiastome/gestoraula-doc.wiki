@@ -19,7 +19,7 @@ Al seleccionar un curso se mostrará la lista de alumnos. El usuario podrá ver 
 
 En la lista de los alumnos el usuario podrá seleccionar una fecha desde el calendario y automáticamente se mostrarán las asistencias registradas en esa fecha. También podrá editarlas y guardarlas.   
 
-3. **Asociar alumno a un curso**:
+5. **Asociar alumno a un curso**:
 
 En la lista de los alumnos el usuario al presionar el botón "Registrar alumnos" se mostrará una tabla con los alumnos registrados y podrá seleccionar a los alumnos que serán registrados al curso. 
 
