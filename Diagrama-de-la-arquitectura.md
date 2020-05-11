@@ -11,6 +11,7 @@
 * Para la base de datos utilizamos una base relacional en Postgresql.
 * Para la interacción con la base de datos utilizamos el módulo JPA Repository que nos permite definir las entidades persistentes. 
 
-## Diagrama de la arquitectura
+
+## Diagrama de la arquitectura (Crear cursos, registrar asistencias)
 
 ![](https://github.com/jeremiastome/gestoraula-doc/blob/master/Diagrama%20de%20arquitectura.jpg)
