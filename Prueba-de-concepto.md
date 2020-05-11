@@ -6,8 +6,8 @@
 * **Visualizar todos los cursos**
 Vista para que un usuario pueda ver los cursos creados.
 
-* **Visualizar los alumnos de un curso**: * * *
-El usuario puede seleccionar un curso para ver los alumnos del mismo.
+* **Visualizar los alumnos de un curso**: 
+* * *El usuario puede seleccionar un curso para ver los alumnos del mismo.
  
 * **Registrar asistencias** 
 El usuario puede seleccionar los distintos alumnos para registrar asistencias y luego guardarlas en la base de datos.
