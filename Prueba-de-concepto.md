@@ -3,8 +3,8 @@
 
 ### Para la prueba de concepto se realizaron las siguientes funcionalidades 
 
-1. **Visualizar todos los cursos**:
-\Vista para que un usuario pueda ver los cursos creados.
+1. **Visualizar todos los cursos**:\
+Vista para que un usuario pueda ver los cursos creados.
 
 2. **Visualizar los alumnos de un curso**: 
 El usuario puede seleccionar un curso para ver los alumnos del mismo.
