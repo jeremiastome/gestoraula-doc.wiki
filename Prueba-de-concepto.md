@@ -3,7 +3,7 @@
 
 ### Para la prueba de concepto se realizaron las siguientes funcionalidades 
 
-1. **Visualizar todos los cursos**:\
+1. **Visualizar todos los cursos**:
 
 Vista para que un usuario pueda ver los cursos creados.
 
