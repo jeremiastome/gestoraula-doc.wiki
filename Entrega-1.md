@@ -11,11 +11,11 @@ El usuario presiona el botón de "Crear curso" el cual abrirá un formulario par
 
 El usuario presiona el botón de "Crear alumno" el cual abrirá un formulario para ingresar los datos del alumno y guardarlo. 
  
-3. **Eliminar asistencias **:
+3. **Eliminar asistencias**:
 
 Al seleccionar un curso se mostrará la lista de alumnos. El usuario podrá ver las asistencias registradas de la fecha actual y podrá deseleccionar las asistencias registradas y quedaran guardadas.  
 
-4. **Ver y registrar asistencias por fecha **:
+4. **Ver y registrar asistencias por fecha**:
 
 En la lista de los alumnos el usuario podrá seleccionar una fecha desde el calendario y automáticamente se mostrarán las asistencias registradas en esa fecha. También podrá editarlas y guardarlas.   
 
