@@ -14,4 +14,6 @@ El usuario puede seleccionar los distintos alumnos para registrar asistencias y 
 
 Script en el backend para crear los datos de prueba necesarios en la base de datos. 
 
+## Diagrama de los casos de uso 
 
+![](https://github.com/jeremiastome/gestoraula-doc/blob/master/doc/Casos%20de%20uso%20Prueba%20concepto.jpg)
