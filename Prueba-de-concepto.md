@@ -1,5 +1,6 @@
 <h2>Prueba de concepto</h2>
 
+![](https://github.com/jeremiastome/gestoraula-doc/blob/master/doc/Gestion%20alumnos%20-%20Prueba%20de%20concepto.pptx)
 
 ### Para la prueba de concepto se realizaron las siguientes funcionalidades 
 
