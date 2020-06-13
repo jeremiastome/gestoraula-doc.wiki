@@ -28,7 +28,7 @@ En la pantalla del curso el docente podrá generar notas de comunicación para e
 
 7. **Ver y editar alumno**:
 
-El docente podrá ver todos los alumnos registrados y editar su información personal. En caso de que se modifiqué el mail asociado, se enviará un mail notificando el cambio.  
+El docente podrá ver todos los alumnos registrados y editar su información personal. En caso de que se modifique el mail asociado, se enviará un mail notificando el cambio.  
 
 ## Diagrama de los casos de uso:
 
