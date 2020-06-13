@@ -12,4 +12,4 @@ En la lista de los alumnos el usuario al presionar el botón "Registrar alumnos"
 
 ## Diagrama de los casos de uso:
 
-![diagrama de casos de uso - entrega 2](https://github.com/jeremiastome/gestoraula-doc/blob/master/doc/Casos%20de%20uso%20Entrega%202.jpg) 
+![diagrama de casos de uso - entrega 2](https://github.com/jeremiastome/gestoraula-doc/blob/master/doc/Casos%20de%20uso%20Entrega%202.png)
