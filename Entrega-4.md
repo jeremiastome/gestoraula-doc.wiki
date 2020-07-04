@@ -4,19 +4,19 @@
 
 1. **Crear eventos en un curso y agendarlos en Google Calendar**:
 
-El usuario selecciona la pestaña de alumnos y presiona el botón de login con Google, se creará un usuario o iniciará sesión y automáticamente se mostrará el home de la aplicación para alumnos.
+El usuario tiene la posibilidad de crear eventos dentro de un curso y además poder asociarlos a Google Calendar para un mejor control de los mismos.
 
 2. **Agregar plantilla de email**:
 
-El usuario selecciona la pestaña de docentes y presiona el botón de login con Google, se creará un usuario o iniciará sesión y automáticamente se mostrará el home de la aplicación para docentes.
+La plantilla de email fue modificada para tener una mejor visualización y adaptarse mejor al estilo de la aplicación.
 
 3. **Envío de email para notificar acciones dentro de la aplicación**: 
 
-El docente registra un alumno a la aplicación y automáticamente se envía una notificación por mail a la dirección asociada al alumno registrado. 
+El docente al realizar acciones como crear un alumno, remover un alumno de un curso o crear una notificación nueva para un curso envía notificaciones al email asociado del alumno para tener un mejor control sobre las actividades.
  
 4. **Mejorar adaptabilidad visual para diferentes dispositivos**:
 
-Al seleccionar un curso se mostrará la lista de alumnos. El usuario podrá ver las asistencias registradas de la fecha actual y podrá deseleccionar para guardar las inasistencias.  
+Mediante el uso de media queries se mejoro la adaptabilidad visual para diferentes dispositivos. 
 
 ## Diagrama de los casos de uso:
 
