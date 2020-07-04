@@ -20,4 +20,4 @@ Mediante el uso de media queries se mejoro la adaptabilidad visual para diferent
 
 ## Diagrama de los casos de uso:
 
-![diagrama de casos de uso - entrega 3](https://github.com/jeremiastome/gestoraula-doc/blob/master/doc/Casos%20de%20uso%20Entrega%203.png)
+![diagrama de casos de uso - entrega 4](https://github.com/jeremiastome/gestoraula-doc/blob/master/doc/Diagrama%20casos%20de%20uso%204.png)
