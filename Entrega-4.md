@@ -21,4 +21,3 @@ Al seleccionar un curso se mostrará la lista de alumnos. El usuario podrá ver 
 ## Diagrama de los casos de uso:
 
 ![diagrama de casos de uso - entrega 3](https://github.com/jeremiastome/gestoraula-doc/blob/master/doc/Casos%20de%20uso%20Entrega%203.png)
-
